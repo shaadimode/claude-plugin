@@ -1,7 +1,10 @@
 {
   "name": "shaadimode",
-  "description": "ShaadiMode connector and skills: run an Indian wedding (invitations, save-the-dates, films, guests, RSVPs, WhatsApp) or an invite-maker studio from Claude.",
-  "version": "1.0.0",
-  "author": { "name": "ShaadiMode (Clazro Technology Private Limited)", "url": "https://shaadimode.com" },
+  "description": "ShaadiMode connector and skills: run an Indian wedding (invitations, save-the-dates, films, guests, RSVPs, WhatsApp, seating, the wedding day, Photo Booth) or an invite-maker studio from Claude.",
+  "version": "1.1.0",
+  "author": {
+    "name": "ShaadiMode (Clazro Technology Private Limited)",
+    "url": "https://shaadimode.com"
+  },
   "homepage": "https://shaadimode.com/mcp"
 }

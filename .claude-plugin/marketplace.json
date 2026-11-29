@@ -1,16 +1,32 @@
 {
   "name": "shaadimode",
-  "owner": { "name": "ShaadiMode (Clazro Technology Private Limited)", "url": "https://shaadimode.com" },
-  "metadata": { "description": "ShaadiMode for Claude: the connector and skills for couples and invite makers.", "version": "1.0.0" },
+  "owner": {
+    "name": "ShaadiMode (Clazro Technology Private Limited)",
+    "url": "https://shaadimode.com"
+  },
+  "metadata": {
+    "description": "ShaadiMode for Claude: the connector and skills for couples and invite makers.",
+    "version": "1.1.0"
+  },
   "plugins": [
     {
       "name": "shaadimode",
-      "description": "Run an Indian wedding — invitations, save-the-dates, films, guests, RSVPs, WhatsApp — or an invite-maker studio from Claude. The ShaadiMode connector plus a couple skill and an invite-maker skill.",
-      "version": "1.0.0",
+      "description": "Run an Indian wedding — invitations, save-the-dates, films, guests, RSVPs, WhatsApp, seating, the wedding day, Photo Booth — or an invite-maker studio from Claude. The ShaadiMode connector plus a couple skill and an invite-maker skill.",
+      "version": "1.1.0",
       "source": "./shaadimode",
       "homepage": "https://shaadimode.com/mcp",
       "category": "productivity",
-      "keywords": ["wedding", "invitation", "save the date", "india", "rsvp", "whatsapp", "invite maker"]
+      "keywords": [
+        "wedding",
+        "invitation",
+        "save the date",
+        "india",
+        "rsvp",
+        "whatsapp",
+        "invite maker",
+        "seating",
+        "photo booth"
+      ]
     }
   ]
 }

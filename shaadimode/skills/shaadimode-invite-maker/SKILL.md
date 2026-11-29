@@ -25,6 +25,9 @@ journey and the rules.
 1. `find_designs` — the whole catalogue with each design's credits (taken once, on its first clean download). Show a
    few with pictures; **start an order only once the creator picks one.**
 2. `start_order` (design, optional client; `details_form` gives a form link the client fills in).
+   The client's details often arrive as a forwarded WhatsApp message or a **photo of their printed card** (any
+   language): read it yourself, show the creator what you read (names, parents with their relation, functions, dates,
+   times, venues) and ask about anything unclear before saving — never fill a gap with a guess.
 3. `get_order` — a new order carries the design's **SAMPLE functions and dates**. Replace each one with `edit_order`
    (change it by its `function_id`, or remove it) — don't just add new ones. Names, parents, city, venues the same way.
    `edit_order` reads back what is saved — report that, not what you assumed. Date not fixed? Use the likely date: dates
@@ -51,6 +54,7 @@ journey and the rules.
 - "Show my orders and credits."
 - "Find royal Rajasthani invitations under 30 credits."
 - "New order for the Sharma family: [paste the client's message]."
+- "Here's a photo of the client's printed card — make the same invite in this design."
 - "Make the 3D film for Testriya & Testaman and show me the preview."
 - "Add these families and give me their links: …"
 
